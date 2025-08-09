@@ -1,0 +1,6 @@
+python-telegram-bot==20.6
+requests==2.31.0
+web3==6.2.0
+solana==0.28.0
+pandas==2.1.2
+matplotlib==3.8.1
